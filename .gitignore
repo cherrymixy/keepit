@@ -1,0 +1,6 @@
+.omc/
+.vercel/
+.env*
+.DS_Store
+node_modules/
+supabase/.temp/
